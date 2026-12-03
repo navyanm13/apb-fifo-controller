@@ -1,0 +1,35 @@
+METHODOLOGY
+
+The methodology followed for the design and verification of the AMBA APB Based FIFO Controller IP consists of the following stages:
+
+1. System Design
+
+The overall architecture of the APB-based FIFO controller was planned by identifying the required modules and their functions.
+
+2. APB Slave Interface Design
+
+The APB slave interface was designed to communicate with the APB bus using signals such as PCLK, PRESETn, PSEL, PENABLE, PWRITE, PADDR, PWDATA and PRDATA.
+
+3. FIFO Controller Design
+
+The FIFO controller was designed to manage data read and write operations, maintain read and write pointers, and monitor FIFO status.
+
+4. FIFO Memory Design
+
+A FIFO memory structure was used to store data temporarily. The design uses a depth of 16 entries, with each entry holding 32 bits.
+
+5. Status Monitoring
+
+Status registers were included to monitor FIFO conditions such as full, empty, almost full, almost empty, overflow and underflow.
+
+6. Simulation and Verification
+
+The design was simulated using the tools described in the project report. Read and write operations, reset behaviour, data ordering and FIFO status conditions were examined using simulation waveforms.
+
+7. Result Analysis
+
+The simulation results and timing reports were analysed to evaluate the functionality and behaviour of the designed FIFO controller.
+
+⸻
+
+The methodology ensures structured design, implementation and functional verification of the APB-based FIFO controller IP.
