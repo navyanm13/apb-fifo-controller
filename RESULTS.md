@@ -1,22 +1,45 @@
+Results
 
-# Simulation Results
+1. FIFO Design Specifications
 
-## Overall Controller Behaviour
+* FIFO Depth: 16 entries
+* Data Width: 32 bits
+* Total Storage Capacity: 512 bits
+* Interface: AMBA APB
 
-The AMBA APB-based FIFO Controller IP was verified through simulation and waveform analysis.
+2. Functional Simulation Results
 
-## Observed Behaviour
+The design was functionally verified using Xilinx Vivado Design Suite.
 
-- FIFO reset initializes the FIFO count to zero.
-- Write operations store data into FIFO memory.
-- The write address advances during write operations.
-- FIFO count increases as data is written, reaching a maximum depth of 16 entries.
-- The full flag becomes HIGH when FIFO capacity is reached.
-- Read operations retrieve stored data from FIFO memory.
-- The read address advances and FIFO count decreases during read operations.
-- The empty flag becomes HIGH when all stored data has been read.
-- APB signals demonstrate communication between the APB interface and FIFO controller.
+The simulation analysis covered:
 
-## Conclusion
+* APB read and write transactions
+* FIFO data ordering
+* Read and write pointer updates
+* Reset operation
+* FIFO full and empty conditions
 
-The overall simulation waveform demonstrates the integrated operation of APB communication, FIFO data storage and retrieval, address updates, FIFO count management, and status flag generation.
+3. Timing Analysis
+
+The reported synthesis-stage timing results are:
+
+Parameter	Result
+Clock Frequency	100 MHz
+Clock Period	10 ns
+WNS	+5.820 ns
+TNS	0 ns
+WHS	+0.101 ns
+THS	0 ns
+
+These are synthesis-stage results, not post-route timing results.
+
+4. Power Analysis
+
+* Reported Total Power: 0.068 W
+* Reported Dynamic Power: 0.000 W
+
+These are preliminary power estimates and should not be interpreted as measured hardware power.
+
+5. Overall Outcome
+
+The simulation and analysis results support the functional evaluation of the designed AMBA APB-based FIFO Controller IP.
