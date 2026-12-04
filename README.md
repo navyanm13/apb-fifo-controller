@@ -48,8 +48,8 @@ Simulation waveforms were analysed to verify the design behaviour.
 Simulation Results
 
 The simulation results demonstrate the FIFO controller’s expected read and write operations and status behaviour.
-
-See the simulation-results folder for waveform images.
+  
+Simulation and verification details are documented in this repository and the project report. Waveform image files are not included.
 
 Applications
 
