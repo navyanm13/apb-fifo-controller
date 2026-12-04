@@ -73,3 +73,15 @@ Completed
 ⸻
 
 Developed as an academic major project by ECE students at Atria Institute of Technology.
+
+## Team Members
+
+- Navya NM – 1AT23EC116
+- Prajwal M – 1AT23EC126
+- Sai Shreyas S – 1AT23EC145
+
+**Department:** Electronics and Communication Engineering
+
+**Institution:** Atria Institute of Technology
+
+**Academic Year:** 2026–2027
