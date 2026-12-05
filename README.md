@@ -85,3 +85,9 @@ Developed as an academic major project by ECE students at Atria Institute of Tec
 **Institution:** Atria Institute of Technology
 
 **Academic Year:** 2026–2027
+Overall Simulation Waveform
+
+The following waveform represents the overall simulation of the AMBA APB-Based FIFO Controller IP.
+
+It illustrates the interaction of the APB interface and FIFO controller signals during simulation.
+
